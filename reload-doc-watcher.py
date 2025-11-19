@@ -13,6 +13,11 @@ from pathlib import Path
 from watchdog.observers import Observer
 from watchdog.events import FileSystemEventHandler
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 # Configuration
 SITE_NAME = os.environ.get("FRAPPE_SITE", "tutorix.local")
 BENCH_PATH = "/workspace/frappe-bench"
